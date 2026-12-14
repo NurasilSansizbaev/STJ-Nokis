@@ -41,7 +41,7 @@ const { app } = createApp({
   tokenTtlSeconds: TOKEN_TTL_SECONDS,
 });
 
-app.listen(PORT, '127.0.0.1', () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`[TTJ-Nokis API] Server http://127.0.0.1:${PORT} adresinde iske tústi.`);
   console.log(`[TTJ-Nokis DB] SQLite (WAL): ${DB_PATH}`);
 });
